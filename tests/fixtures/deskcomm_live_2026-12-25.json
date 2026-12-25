@@ -1,0 +1,38 @@
+[
+  {
+    "expect": "keep",
+    "issue": {"number": 7137, "title": "Setores e Cadências: seis botões só com ícone não dizem o que fazem ao passar o mouse",
+      "body": "O pedido é mostrar o nome ao passar o mouse, como o #6961 fez em Dados externos. ... **Pronto quando:** os seis botões mostram o nome ao passar o mouse, no idioma do painel, e os testes passam. **Quer pegar?** Comente **eu pego**",
+      "labels": [{"name": "enhancement"}, {"name": "help wanted"}, {"name": "area/ui"}],
+      "assignee": null, "assignees": [], "created_at": "2026-12-25T12:05:21Z",
+      "html_url": "https://github.com/melgarafael/DeskcommCRM/issues/7137", "comments": 0},
+    "comments": [],
+    "timeline": [{"event": "cross-referenced", "source": {"issue": {"html_url": "https://github.com/melgarafael/DeskcommCRM/pull/6961", "state": "closed", "pull_request": {"merged_at": "2026-12-24T09:07:40Z"}}}}]
+  },
+  {
+    "expect": "reject",
+    "issue": {"number": 7136, "title": "Conexões › Novo número de voz: clicar no nome dos campos não leva ao campo",
+      "body": "É o mesmo caso dos filtros da Auditoria, corrigido no #7108. **Quer pegar?** Comente **eu pego**",
+      "labels": [{"name": "enhancement"}, {"name": "help wanted"}, {"name": "area/ui"}],
+      "assignee": null, "assignees": [], "created_at": "2026-12-25T12:05:17Z",
+      "html_url": "https://github.com/melgarafael/DeskcommCRM/issues/7136", "comments": 1},
+    "comments": [{"user": {"login": "kaz004"}, "body": "eu pego", "created_at": "2026-12-25T12:22:13Z"}],
+    "timeline": [
+      {"event": "cross-referenced", "source": {"issue": {"html_url": "https://github.com/melgarafael/DeskcommCRM/pull/7108", "state": "closed", "pull_request": {"merged_at": "2026-12-24T23:24:02Z"}}}},
+      {"event": "cross-referenced", "source": {"issue": {"html_url": "https://github.com/melgarafael/DeskcommCRM/pull/7141", "state": "open", "pull_request": {"merged_at": null}}}}
+    ]
+  },
+  {
+    "expect": "reject",
+    "issue": {"number": 7092, "title": "Configurações › Tags em inglês: quatro mensagens de erro ficam em português",
+      "body": "... **Reservada para o 1º PR** de quem ainda não contribuiu ...",
+      "labels": [{"name": "bug"}, {"name": "good first issue"}, {"name": "area/ui"}],
+      "assignee": null, "assignees": [], "created_at": "2026-12-24T17:31:05Z",
+      "html_url": "https://github.com/melgarafael/DeskcommCRM/issues/7092", "comments": 0},
+    "comments": [],
+    "timeline": [
+      {"event": "cross-referenced", "source": {"issue": {"html_url": "https://github.com/Abdullahahmad666/oss-issue-scout/issues/29", "state": "closed", "pull_request": null}}},
+      {"event": "cross-referenced", "source": {"issue": {"html_url": "https://github.com/melgarafael/DeskcommCRM/pull/7127", "state": "open", "pull_request": {"merged_at": null}}}}
+    ]
+  }
+]
