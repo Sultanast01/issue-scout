@@ -1,0 +1,37 @@
+# Repos issue-scout checks every run.
+# Why a separate file: you can add or remove repos without touching the code.
+#
+# Per-repo options (all optional):
+#   labels:        labels to search for (any of them matches)
+#   claim_phrases: extra phrases that mean "I'm taking this" in this repo
+#   skip_if_body:  if the issue body contains any of these, skip it
+#   skip_labels:   skip issues carrying any of these labels
+
+defaults:
+  labels: ["good first issue", "help wanted", "documentation", "docs", "easy"]
+  days: 14            # only issues created or updated in the last N days
+  skip_labels: ["CUDA", "Build / CI", "on hold", "Needs Decision", "Needs Discussion"]
+
+repos:
+  - name: Lightning-AI/pytorch-lightning
+  - name: Qiskit/qiskit
+  - name: scikit-learn/scikit-learn
+    labels: ["good first issue", "Easy", "Documentation"]
+  - name: pandas-dev/pandas
+    labels: ["good first issue", "Docs"]
+    claim_phrases: ["/take"]
+  - name: mdn/content
+  - name: pyro-ppl/pyro
+  - name: numba/numba
+  - name: huggingface/huggingface_hub
+  - name: huggingface/datasets
+  - name: huggingface/transformers
+    labels: ["Good First Issue", "Good Second Issue", "Documentation"]
+  - name: huggingface/lighteval
+  - name: tornadoweb/tornado
+  - name: citylearn-project/CityLearn
+  - name: melgarafael/DeskcommCRM
+    claim_phrases: ["eu pego", "pego esta", "pego essa"]
+    # These issues are reserved for people with no PR in the repo yet.
+    skip_if_body: ["Reservada para o 1º PR", "Reservada para a 1ª contribuição"]
+  - name: selimfirat/pysad
